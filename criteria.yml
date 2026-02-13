@@ -1,0 +1,80 @@
+budget:
+  max_asking_price: 150000
+
+targets:
+  min_monthly_profit: 250
+  prefer_monthly_profit: 500
+  time_to_profit_months: 6
+  max_payback_years: 3
+
+no_go:
+  regulated_keywords:
+    - "supplement"
+    - "pharmaceutical"
+    - "cannabis"
+    - "gambling"
+    - "adult"
+    - "weapon"
+    - "payday"
+    - "loan"
+  complexity_keywords:
+    - "marketplace"
+    - "two-sided"
+    - "inventory heavy"
+  non_ecommerce_keywords:
+    - "agency"
+    - "consulting"
+    - "freelance"
+    - "lead gen"
+    - "lead generation"
+    - "affiliate"
+    - "content site"
+    - "blog monetization"
+    - "crypto"
+    - "blockchain"
+    - "saas"
+    - "software as a service"
+    - "social media management"
+    - "seo service"
+    - "web design"
+    - "marketing agency"
+    - "pr agency"
+    - "virtual assistant"
+
+ecommerce:
+  valid_property_types:
+    - "ecommerce_store"
+    - "fba"
+  positive_keywords:
+    - "ecommerce"
+    - "e-commerce"
+    - "shopify"
+    - "amazon"
+    - "fba"
+    - "kdp"
+    - "dtc"
+    - "direct to consumer"
+    - "physical product"
+    - "online store"
+    - "brand"
+    - "retail"
+    - "wholesale"
+    - "dropship"
+    - "woocommerce"
+    - "bigcommerce"
+    - "etsy"
+
+weights:
+  recurring: 15
+  branded_product: 15
+  simplicity: 10
+  low_sku: 10
+  low_ad_dependency: 10
+  payback_period: 15
+  profit_signal: 15
+  saves_money: 5
+  low_supplier_risk: 5
+
+thresholds:
+  shortlist: 60
+  review: 25

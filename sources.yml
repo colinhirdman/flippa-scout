@@ -1,0 +1,10 @@
+flippa:
+  base_url: "https://flippa.com/v3/listings"
+  property_types:
+    - "ecommerce_store"
+    - "fba"
+  page_size: 30
+  max_pages: 3
+  sort: "most_recent"
+  rate_limit_delay: 4.0
+  require_location: "United States"
